@@ -85,5 +85,8 @@ Form1.cs	UI, drawing, physics, recognition, PubChem lookup, save/load
 ChemistryModels.cs	ElementType and the Atom class
 
 VCXP (c) Copyright 2026 Lion-A Softwares
+This program comes with ABSOLUTELY NO WARRANTY, using it is your responsibility.
+Read LICENSE.txt or GNU GPLv3 (GNU IS NOT UNIX GENERAL PUBLIC LICENSE version 3)
 
 Thanks, Mr. Cobalt
+Communicate : mrcobalt.info@gmail.com
